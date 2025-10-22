@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join Our Telegram</title>
+  <meta name="description" content="Tap to join the official Telegram community." />
+  <meta property="og:title" content="Join our Telegram" />
+  <meta property="og:description" content="Tap to join the official Telegram community." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://t.me/rzfdudeoffical" />
+  <meta property="og:image" content="https://telegram.org/img/share/telegram_logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#0f0c29; --bg2:#302b63; --bg3:#24243e;
+      --card:#0b0b14cc; --stroke:#ffffff22; --txt:#e8e8ff; --muted:#b5b6c9; --accent:#2AABEE;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif; color:var(--txt);
+      background: radial-gradient(1200px 800px at 20% 10%, #5e4af71a 0%, transparent 55%),
+                  radial-gradient(900px 700px at 80% 80%, #00ffe51a 0%, transparent 60%),
+                  linear-gradient(120deg,var(--bg1),var(--bg2) 45%,var(--bg3));
+      overflow-x:hidden;
+    }
+    /* animated grain */
+    .grain{position:fixed;inset:0;pointer-events:none;opacity:.06;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/></filter><rect width="120" height="120" filter="url(%23n)"/></svg>');animation:grain 8s steps(10) infinite}
+    @keyframes grain{0%{transform:translate(0,0)}10%{transform:translate(-5%, -10%)}20%{transform:translate(-15%, 5%)}30%{transform:translate(7%, -25%)}40%{transform:translate(-5%, 25%)}50%{transform:translate(-15%, 10%)}60%{transform:translate(15%, 0)}70%{transform:translate(0,15%)}80%{transform:translate(3%,10%)}90%{transform:translate(-10%,0)}100%{transform:translate(0,0)}}
+
+    .wrap{min-height:100%; display:grid; place-items:center; padding:48px 20px}
+
+    .card{
+      position:relative;
+      width:min(880px, 92vw);
+      border-radius:28px;
+      padding:32px; 
+      background:linear-gradient(180deg, #0c0c16d9, #0b0b14cc);
+      border:1px solid var(--stroke);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 40px #00000055, inset 0 1px 0 #ffffff0d;
+      overflow:hidden;
+    }
+    .glow{position:absolute; inset:auto -40% -40% auto; width:620px; height:620px; border-radius:50%; background:radial-gradient(closest-side, #2AABEE33, transparent 70%); filter:blur(42px); pointer-events:none}
+
+    header{display:flex; align-items:center; gap:14px; margin-bottom:22px}
+    .logo{display:grid; place-items:center; width:48px; height:48px; border-radius:14px; background:#101827; border:1px solid #1f2937; box-shadow:inset 0 0 0 1px #ffffff08}
+    .logo svg{width:26px; height:26px}
+    .brand h1{font-size:18px; margin:0 0 2px; letter-spacing:.3px}
+    .brand p{margin:0; color:var(--muted); font-size:13px}
+
+    .hero{padding:18px 6px 8px}
+    .eyebrow{display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:12px; letter-spacing:.12em; color:#c6e8ff; text-transform:uppercase; background:#0ea5e91a; border:1px solid #ffffff14; padding:8px 12px; border-radius:999px}
+    .title{margin:14px 0 10px; font-size: clamp(36px, 5.5vw, 64px); line-height:1.05; letter-spacing:-.02em}
+    .subtitle{margin:0; color:var(--muted); font-size: clamp(14px, 2.2vw, 18px)}
+
+    .ctaRow{display:flex; flex-wrap:wrap; gap:12px; margin:28px 0 6px}
+    .btn{--bg:#141a27; --bd:#ffffff2a; --fx:#ffffff; appearance:none; border:none; cursor:pointer; padding:14px 18px; border-radius:14px; font-weight:700; letter-spacing:.02em; font-size:15px; display:inline-flex; align-items:center; gap:10px; color:var(--txt); background:linear-gradient(180deg, #1a2030, var(--bg)); border:1px solid var(--bd); box-shadow: 0 6px 22px #00000044, inset 0 1px 0 #ffffff1a; text-decoration:none}
+    .btn svg{width:18px; height:18px}
+    .btn.primary{--bg:#0b1722; --bd:#5ad0ff55; background:linear-gradient(180deg,#0d2030,#0b1722); color:#dff6ff;}
+    .btn.primary .pulse{position:absolute; inset:0; border-radius:inherit; box-shadow:0 0 0 0 rgba(42,171,238,.25); animation:pulse 2.4s infinite}
+    @keyframes pulse{to{box-shadow:0 0 0 32px rgba(42,171,238,0)}}
+    .btn.telegram{background:linear-gradient(180deg, #1a2633, #0c141d); border-color:#43b4ff55}
+
+    .meta{display:flex; flex-wrap:wrap; gap:16px; margin-top:16px; color:#c9d1e3b0; font-size:13px}
+    .meta .chip{display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; border:1px solid #ffffff1a; background:#0ea5e91a}
+
+    .showcase{margin-top:26px; border-radius:20px; border:1px solid #ffffff12; background:linear-gradient(180deg,#0b0f18,#0a0e15); padding:14px; display:grid; grid-template-columns: 1fr; gap:12px}
+    .showcase .panel{border-radius:16px; border:1px dashed #ffffff15; padding:18px; background:#0d121c}
+    .showcase h3{margin:0 0 8px; font-size:14px; color:#d6eaff}
+    .showcase p{margin:0; font-size:13px; color:#a8b0c7}
+
+    footer{margin-top:26px; color:#9aa3ba; font-size:12px; display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap}
+    .small{opacity:.85}
+
+    /* floating orbs */
+    .orb{position:absolute; border-radius:50%; filter:blur(32px); opacity:.6; mix-blend:screen}
+    .orb.one{width:180px;height:180px;left:-40px;top:-40px;background:#6d28d9aa;animation:float1 12s ease-in-out infinite}
+    .orb.two{width:220px;height:220px;right:-60px;bottom:-60px;background:#00e5ffaa; animation:float2 14s ease-in-out infinite}
+    @keyframes float1{0%,100%{transform:translate(0,0)}50%{transform:translate(24px,18px)}}
+    @keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(-24px,-14px)}}
+
+    /* responsive */
+    @media (min-width:720px){
+      .showcase{grid-template-columns: repeat(3, 1fr)}
+    }
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="card">
+      <div class="orb one" aria-hidden="true"></div>
+      <div class="orb two" aria-hidden="true"></div>
+      <span class="glow" aria-hidden="true"></span>
+
+      <header>
+        <div class="logo" aria-hidden="true" role="img" title="Telegram">
+          <!-- Telegram mark -->
+          <svg viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="120" cy="120" r="120" fill="#2AABEE"/>
+            <path d="M177.8 71.6c4.2-1.7 7.8.9 6.8 6.4l-22.7 107.2c-1.1 5.3-4.4 6.6-9 4.1l-39.9-29.4-19.2 18.5c-2.1 2.1-3.8 3.8-7.8 3.8l2.8-40.1 73.1-66c3.2-2.8-.7-4.4-4.9-1.6l-90.4 56.8-39-12.3c-8.5-2.7-8.7-8.6 1.9-12.7l147.5-57.7z" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="brand">
+          <h1>@rzfdudeoffical</h1>
+          <p>Official Telegram community</p>
+        </div>
+      </header>
+
+      <section class="hero">
+        <span class="eyebrow">We’re live</span>
+        <h2 class="title">One tap to join the server</h2>
+        <p class="subtitle">Fast updates, drops, and the latest news — straight on Telegram.</p>
+
+        <div class="ctaRow">
+          <a class="btn primary" href="tg://resolve?domain=rzfdudeoffical" rel="noopener nofollow" id="openTelegram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 12.99 20.17 4.2c.83-.4 1.58.4 1.3 1.25l-4.57 13.64c-.3.9-1.33 1.06-1.9.34l-4.3-5.47-4.52 3.4c-.9.68-2.17.2-2.3-.93L2 13v-.01z"/></svg>
+            Open in Telegram
+            <span class="pulse" aria-hidden="true"></span>
+          </a>
+          <a class="btn telegram" href="https://t.me/rzfdudeoffical" target="_blank" rel="noopener" id="openBrowser">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h18v2H3V3zm0 4h18v2H3V7zm0 4h18v2H3v-2zm0 4h18v2H3v-2z"/></svg>
+            Open in Browser
+          </a>
+          <button class="btn" id="copyLink" type="button">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16 1H4c-1.1 0-2 .9-2 2v12h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+            Copy Invite Link
+          </button>
+        </div>
+
+        <div class="meta" aria-label="Details">
+          <span class="chip" title="Deep-link works if the app is installed">Deep link enabled</span>
+          <span class="chip">Secure • No sign‑up</span>
+          <span class="chip">Works on iOS / Android / Desktop</span>
+        </div>
+      </section>
+
+      <section class="showcase" aria-label="What you get">
+        <div class="panel">
+          <h3>Instant updates</h3>
+          <p>Turn on notifications to never miss announcements or drops.</p>
+        </div>
+        <div class="panel">
+          <h3>Community access</h3>
+          <p>Chat, ask questions, and connect with the team and members.</p>
+        </div>
+        <div class="panel">
+          <h3>Safe link</h3>
+          <p>Direct official link to our only server: <span style="word-break:break-all">t.me/rzfdudeoffical</span></p>
+        </div>
+      </section>
+
+      <footer>
+        <span class="small">© <span id="year"></span> Official Telegram — All rights reserved.</span>
+        <span class="small">Not affiliated with Telegram™</span>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // copy link
+    const copyBtn = document.getElementById('copyLink');
+    copyBtn.addEventListener('click', async () => {
+      const url = 'https://t.me/rzfdudeoffical';
+      try {
+        await navigator.clipboard.writeText(url);
+        copyBtn.textContent = 'Link Copied!';
+        setTimeout(()=> copyBtn.innerHTML = `\n            <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M16 1H4c-1.1 0-2 .9-2 2v12h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z\"/></svg>\n            Copy Invite Link\n          `, 1600);
+      } catch (e) {
+        window.prompt('Copy this link:', url);
+      }
+    });
+
+    // Opportunistic deep link: if Telegram is installed, the tg:// link opens; else fallback after 900ms
+    const tgBtn = document.getElementById('openTelegram');
+    tgBtn.addEventListener('click', (e) => {
+      const start = Date.now();
+      setTimeout(() => {
+        const elapsed = Date.now() - start;
+        if (elapsed < 1100) {
+          // likely failed to open Telegram, do nothing (user can use browser button)
+        }
+      }, 900);
+    });
+  </script>
+</body>
+</html>
